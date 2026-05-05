@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cg-lab/
+.venv/
+.vscode/
